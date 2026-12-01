@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "pre": {
+    "versionCode": 10400001,
+    "versionName": "1.4.0-pre",
+    "publishedAt": "2026-12-02T00:00:00Z",
+    "minSupported": 10400001,
+    "size": 0,
+    "sha256": "",
+    "apk": "",
+    "notes": [
+      {
+        "type": "data",
+        "text": "初始发布通道建立，当前版本即为最新 pre 构建"
+      }
+    ],
+    "fullNotes": "https://github.com/mihsian77/Emubox-releases"
+  }
+}
