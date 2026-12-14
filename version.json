@@ -1,19 +1,39 @@
 {
   "schema": 1,
   "pre": {
-    "versionCode": 10400001,
-    "versionName": "1.4.0-pre",
-    "publishedAt": "2026-12-02T00:00:00Z",
+    "versionCode": 10400999,
+    "versionName": "1.4.0",
+    "publishedAt": "2026-12-14T07:41:49Z",
     "minSupported": 10400001,
-    "size": 0,
-    "sha256": "",
-    "apk": "",
+    "size": 11263461,
+    "sha256": "81ce03e334a8563f605fe29d4ea9ef831930830735cfa9e3b40addc6e0a0cbe9",
+    "apk": "https://github.com/mihsian77/Emubox-releases/releases/download/app-latest/app-release.apk",
     "notes": [
       {
-        "type": "data",
-        "text": "初始发布通道建立，当前版本即为最新 pre 构建"
+        "type": "new",
+        "text": "分区重排：一屏一个子分区，资讯合并为底部独立入口，模拟器区补到三级筛选"
+      },
+      {
+        "type": "new",
+        "text": "设备页新增「可玩库」：按本机芯片 GPU 分与内存，把 15 个平台分成流畅 / 勉强 / 吃力三档"
+      },
+      {
+        "type": "new",
+        "text": "驱动区首屏直接回答「我这台该装哪个」：本机推荐前置，渲染实测兼容模式开放给 Turnip / PanVK 等第三方驱动"
+      },
+      {
+        "type": "new",
+        "text": "崩溃兜底：闪退自动落盘崩溃日志，反馈表单可一键附带最近日志"
+      },
+      {
+        "type": "fix",
+        "text": "英文界面约 200 处中文泄漏清欠；EmuReady 兼容卡合并本机与同芯片参考（不再只显示两个类别）"
+      },
+      {
+        "type": "fix",
+        "text": "下载库按项目分组、断点续传与完成态判定修复、详情页数字口径统一"
       }
     ],
-    "fullNotes": "https://github.com/mihsian77/Emubox-releases"
+    "fullNotes": "https://github.com/mihsian77/Emubox-releases/releases/tag/app-latest"
   }
 }
