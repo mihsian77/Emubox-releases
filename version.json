@@ -1,73 +1,57 @@
 {
   "schema": 1,
   "pre": {
-    "versionCode": 10400999,
-    "versionName": "1.4.0",
-    "publishedAt": "2026-12-14T07:41:49Z",
+    "versionCode": 10401999,
+    "versionName": "1.4.1",
+    "publishedAt": "2026-12-20T21:34:49Z",
     "minSupported": 10400001,
-    "size": 11263461,
-    "sha256": "81ce03e334a8563f605fe29d4ea9ef831930830735cfa9e3b40addc6e0a0cbe9",
-    "apk": "https://github.com/mihsian77/Emubox-releases/releases/download/app-latest/app-release.apk",
+    "size": 9646186,
+    "sha256": "24e66b38f6127f73bba59a317567231f455d8b0944c4904a7453172f8dd3d72b",
+    "apk": "https://github.com/mihsian77/Emubox-releases/releases/download/app-latest/EmuBox-1.4.1.apk",
     "notes": [
       {
         "type": "new",
-        "text": "分区重排：一屏一个子分区，资讯合并为底部独立入口，模拟器区补到三级筛选"
+        "text": "安装包瘦身：删掉 9.4MB 无人读的旧数据，包体明显变小"
       },
       {
         "type": "new",
-        "text": "设备页新增「可玩库」：按本机芯片 GPU 分与内存，把 15 个平台分成流畅 / 勉强 / 吃力三档"
-      },
-      {
-        "type": "new",
-        "text": "驱动区首屏直接回答「我这台该装哪个」：本机推荐前置，渲染实测兼容模式开放给 Turnip / PanVK 等第三方驱动"
-      },
-      {
-        "type": "new",
-        "text": "崩溃兜底：闪退自动落盘崩溃日志，反馈表单可一键附带最近日志"
+        "text": "配置推荐接入 bannerhub-game-configs 第三源，GPU 组合 63 个键、样本更全"
       },
       {
         "type": "fix",
-        "text": "英文界面约 200 处中文泄漏清欠；EmuReady 兼容卡合并本机与同芯片参考（不再只显示两个类别）"
+        "text": "驱动注册表修正混装仓库厂商错配（DroidDeck 拆 Mali PanVK / Xclipse RADV；过滤 amd64 包）"
       },
       {
         "type": "fix",
-        "text": "下载库按项目分组、断点续传与完成态判定修复、详情页数字口径统一"
+        "text": "英文界面主路径与指南页补完；EmuReady 逐 SoC 兼容数据刷新到 12-20（166 SoC）"
       }
     ],
     "fullNotes": "https://github.com/mihsian77/Emubox-releases/releases/tag/app-latest"
   },
   "stable": {
-    "versionCode": 10400999,
-    "versionName": "1.4.0",
-    "publishedAt": "2026-12-14T07:42:22Z",
+    "versionCode": 10401999,
+    "versionName": "1.4.1",
+    "publishedAt": "2026-12-20T21:34:49Z",
     "minSupported": 10400001,
-    "size": 11263461,
-    "sha256": "81ce03e334a8563f605fe29d4ea9ef831930830735cfa9e3b40addc6e0a0cbe9",
-    "apk": "https://github.com/mihsian77/Emubox-releases/releases/download/app-latest/app-release.apk",
+    "size": 9646186,
+    "sha256": "24e66b38f6127f73bba59a317567231f455d8b0944c4904a7453172f8dd3d72b",
+    "apk": "https://github.com/mihsian77/Emubox-releases/releases/download/app-latest/EmuBox-1.4.1.apk",
     "notes": [
       {
         "type": "new",
-        "text": "分区重排：一屏一个子分区，资讯合并为底部独立入口，模拟器区补到三级筛选"
+        "text": "安装包瘦身：删掉 9.4MB 无人读的旧数据，包体明显变小"
       },
       {
         "type": "new",
-        "text": "设备页新增「可玩库」：按本机芯片 GPU 分与内存，把 15 个平台分成流畅 / 勉强 / 吃力三档"
-      },
-      {
-        "type": "new",
-        "text": "驱动区首屏直接回答「我这台该装哪个」：本机推荐前置，渲染实测兼容模式开放给 Turnip / PanVK 等第三方驱动"
-      },
-      {
-        "type": "new",
-        "text": "崩溃兜底：闪退自动落盘崩溃日志，反馈表单可一键附带最近日志"
+        "text": "配置推荐接入 bannerhub-game-configs 第三源，GPU 组合 63 个键、样本更全"
       },
       {
         "type": "fix",
-        "text": "英文界面约 200 处中文泄漏清欠；EmuReady 兼容卡合并本机与同芯片参考（不再只显示两个类别）"
+        "text": "驱动注册表修正混装仓库厂商错配（DroidDeck 拆 Mali PanVK / Xclipse RADV；过滤 amd64 包）"
       },
       {
         "type": "fix",
-        "text": "下载库按项目分组、断点续传与完成态判定修复、详情页数字口径统一"
+        "text": "英文界面主路径与指南页补完；EmuReady 逐 SoC 兼容数据刷新到 12-20（166 SoC）"
       }
     ],
     "fullNotes": "https://github.com/mihsian77/Emubox-releases/releases/tag/app-latest"
